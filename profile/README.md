@@ -35,8 +35,8 @@ judges the result.
 | | engine |
 |---|---|
 | **[orlab](https://github.com/heibench/orlab)** | OpenRocket, via JPype — load `.ork`, run simulations, extract time series and flight events |
-| **[prusaslicer-py](https://github.com/heibench/prusaslicer-py)** | PrusaSlicer, via its CLI — slice a model and get back a verified artifact, on PATH or as a Flatpak |
-| **[slicelab](https://github.com/heibench/slicelab)** | PrusaSlicer and OrcaSlicer — declare a small configuration delta, and get back G-code plus a lock recording exactly what the engine resolved. *Pre-alpha: the contract and its decisions, no verb implemented yet.* |
+| **[prusaslicer-py](https://github.com/heibench/prusaslicer-py)** | PrusaSlicer, via its CLI — slice a model and get back a verified artifact, on PATH or as a Flatpak. *Archived December 2026.* |
+| **[slicelab](https://github.com/heibench/slicelab)** | PrusaSlicer and OrcaSlicer — declare a small configuration delta, and get back G-code plus a lock recording exactly what the engine resolved. *Pre-alpha: `which`, `presets`, `resolve` and `slice` work.* |
 | **[boardwright](https://github.com/heibench/boardwright)** | KiCad, via `kicad-cli` and its IPC API — generate a board from a short Python description, or edit an existing board or schematic in place, and report success only when KiCad's own ERC, DRC and netlist agree |
 | **[zotgo](https://github.com/heibench/zotgo)** | Zotero 7+, via its HTTP Local API and the Web API — search, read and export a library, and write through Zotero's own local write API, with a `doctor` that reports what the endpoint can actually do |
 | **[wikisync](https://github.com/heibench/wikisync)** | MediaWiki, via its JSON API — pull pages as local wikitext, diff against the pulled baseline, and push back with the wiki's own conflict detection; previews by default and never deletes |
